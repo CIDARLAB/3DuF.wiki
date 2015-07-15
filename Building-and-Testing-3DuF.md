@@ -7,3 +7,8 @@
 [**Babelify:**](https://babeljs.io/docs/setup/#browserify) `npm install --save-dev babelify`
 
 [**Watchify:**](https://github.com/substack/watchify) `npm install -g watchify` 
+
+Run `watchify appSetup.js -t babelify -v --outfile "../../3DuFapp.js`
+
+## Testing Tools
+
