@@ -13,6 +13,7 @@ From the src/app/ folder, run: `watchify appSetup.js -t babelify -v --outfile ".
 ## Testing Tools
 
 [**Mocha:**](http://mochajs.org/) `npm install -g mocha`
+
 [**Mocha-traceur:**](https://github.com/domenic/mocha-traceur) `npm install mocha-traceur --save-dev`
 
 From the src/ folder, run: `mocha --compilers js:mocha-traceur`
