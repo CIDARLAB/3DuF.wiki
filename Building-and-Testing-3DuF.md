@@ -20,5 +20,7 @@ From the src/app/ folder, run:
 
 [**Should.js:**](https://github.com/tj/should.js/) `npm install should --save-dev`
 
-From the src/ folder, run: `mocha --compilers js:mocha-traceur`
+From the src/ folder, run: 
+
+`mocha --compilers js:mocha-traceur`
 
