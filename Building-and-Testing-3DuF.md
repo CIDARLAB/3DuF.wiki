@@ -8,7 +8,9 @@
 
 [**Watchify:**](https://github.com/substack/watchify) `npm install -g watchify` 
 
-From the src/app/ folder, run: `watchify appSetup.js -t babelify -v --outfile "../../3DuFapp.js`
+From the src/app/ folder, run:
+
+`watchify appSetup.js -t babelify -v --outfile "../../3DuFapp.js`
 
 ## Testing Tools
 
