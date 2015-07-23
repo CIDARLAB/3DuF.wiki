@@ -24,7 +24,5 @@ From the src/app/ folder, run:
 
 [**Should.js:**](https://github.com/tj/should.js/) `npm install should --save-dev`
 
-From the src/ folder, run: 
-
-`mocha`
+From the src/ folder, run: `mocha`
 
