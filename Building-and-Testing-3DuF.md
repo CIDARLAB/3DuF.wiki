@@ -26,5 +26,5 @@ From the src/app/ folder, run:
 
 From the src/ folder, run: 
 
-`mocha --compilers js:mocha-traceur`
+`mocha`
 
