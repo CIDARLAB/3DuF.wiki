@@ -1,6 +1,10 @@
-## Building Tools
-
 [**Node and npm:**](https://nodejs.org/download/) Download and install
+
+## Node Libraries
+
+[**node-uuid**](https://github.com/broofa/node-uuid) `npm install node-uuid`
+
+## Building Tools
 
 [**Browserify:**](http://browserify.org/#install) `npm install -g --save-dev watchify`
 
