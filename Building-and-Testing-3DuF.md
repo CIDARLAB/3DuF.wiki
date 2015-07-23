@@ -2,7 +2,7 @@
 
 ## Node Libraries
 
-[**node-uuid**](https://github.com/broofa/node-uuid) `npm install node-uuid`
+[**node-uuid:**](https://github.com/broofa/node-uuid) `npm install node-uuid`
 
 ## Building Tools
 
