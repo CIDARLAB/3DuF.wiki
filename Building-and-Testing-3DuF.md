@@ -12,6 +12,7 @@
 
 [**Watchify:**](https://github.com/substack/watchify) `npm install -g watchify` 
 
+[**require-directory:**](https://github.com/troygoode/node-require-directory) `npm install require-directory` 
 From the src/app/ folder, run:
 
 `watchify appSetup.js -t babelify -v --outfile "../../3DuFapp.js`
@@ -19,8 +20,6 @@ From the src/app/ folder, run:
 ## Testing Tools
 
 [**Mocha:**](http://mochajs.org/) `npm install -g mocha`
-
-[**Mocha-traceur:**](https://github.com/domenic/mocha-traceur) `npm install mocha-traceur --save-dev`
 
 [**Should.js:**](https://github.com/tj/should.js/) `npm install should --save-dev`
 
