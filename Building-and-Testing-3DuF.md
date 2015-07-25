@@ -4,13 +4,13 @@
 
 From the application's root folder (the one with package.json in it), run: `npm install`
 
-## Compiling (from anywhere within the application directory)
+## Compiling
 
 To compile and bundle the main app script (3DuFapp.js), run: `npm run compile`.
 
 To watch the source code and re-compile on changes, run: `npm run watch_compile`
 
-## Testing (from anywhere within the application directory)
+## Testing
 
 To run the full suite of unit tests, run: `npm test`
 
