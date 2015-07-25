@@ -1,28 +1,17 @@
 [**Node and npm:**](https://nodejs.org/download/) Download and install
 
-## Node Libraries
+## Install dependencies first
 
-[**node-uuid:**](https://github.com/broofa/node-uuid) `npm install node-uuid`
+From the application's root folder (the one with package.json in it), run: `npm install`
 
-[**require-directory:**](https://github.com/troygoode/node-require-directory) `npm install require-directory` 
+## Compiling
 
-## Building Tools
+To compile and bundle the main app script (3DuFapp.js), run: `npm run compile`.
+To watch the source code and re-compile on changes, run: `npm run watch_compile`
 
-[**Browserify:**](http://browserify.org/#install) `npm install -g --save-dev watchify`
+## Testing
 
-[**Babelify:**](https://babeljs.io/docs/setup/#browserify) `npm install --save-dev babelify`
-
-[**Watchify:**](https://github.com/substack/watchify) `npm install -g watchify` 
-
-From the src/app/ folder, run:
-
-`watchify appSetup.js -t babelify -v --outfile "../../3DuFapp.js`
-
-## Testing Tools
-
-[**Mocha:**](http://mochajs.org/) `npm install -g mocha`
-
-[**Should.js:**](https://github.com/tj/should.js/) `npm install should --save-dev`
-
-From the src/ folder, run: `mocha`
+To run the full suite of unit tests, run: `npm test`
+To watch the source code and re-run tests on changes, run: `npm run watch_test`
+To check test coverage, run: `npm run cover`, and then open coverage/lcov-report/index.html in a web browser.
 
