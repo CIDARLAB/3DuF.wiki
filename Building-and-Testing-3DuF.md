@@ -1,5 +1,7 @@
 [**Node and npm:**](https://nodejs.org/download/) Download and install
 
+Other than `npm install`, all `npm run` commands can be executed from the command line in any folder in the application directory.
+
 ## Install dependencies first
 
 From the application's root folder (the one with package.json in it), run: `npm install`
