@@ -4,6 +4,8 @@
 
 [**node-uuid:**](https://github.com/broofa/node-uuid) `npm install node-uuid`
 
+[**require-directory:**](https://github.com/troygoode/node-require-directory) `npm install require-directory` 
+
 ## Building Tools
 
 [**Browserify:**](http://browserify.org/#install) `npm install -g --save-dev watchify`
@@ -12,7 +14,6 @@
 
 [**Watchify:**](https://github.com/substack/watchify) `npm install -g watchify` 
 
-[**require-directory:**](https://github.com/troygoode/node-require-directory) `npm install require-directory` 
 From the src/app/ folder, run:
 
 `watchify appSetup.js -t babelify -v --outfile "../../3DuFapp.js`
