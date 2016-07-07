@@ -15,9 +15,21 @@ The structure of the objects describing each of the different types of feature o
 
 {"id":"(unique hash)","name":"New Feature","type":"CircleValve","set":"Basic","params":{"position":[(int),(int)],"radius1":(int),"radius2":(int),"height":(int)}}
 
+### Via
+
+{"id":"(unique hash)","name":"New Feature","type":"Via","set":"Basic","params":{"position":[(int),(int)],"radius1":(int),"radius2":(int),"height":(int)}}
+
 ### Channel
 
 {"id":"(unique hash)","name":"New Feature","type":"Channel","set":"Basic","params":{"start":[(int), (int)],"end":[(int),(int)],"width":(int),"height":(int)}}
+
+### Chamber
+
+{"id":"(unique hash)","name":"New Feature","type":"Chamber","set":"Basic","params":{"start":[(int), (int)],"end":[(int),(int)],"borderWidth":(int),"height":(int)}}
+
+### DiamondReactionChamber
+
+{"id":"(unique hash)","name":"New Feature","type":"DiamondReactionChamber","set":"Basic","params":{"flowChannelWidth":(int),"chamberLength":(int),"orientation":(char),"position":[(int),(int)],"chamberWidth":(int),"height":(int)}}
 
 An example of a full JSON output is given below:
 
