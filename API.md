@@ -7,3 +7,5 @@
 ## Enable Scrolling/Resizing Canvas
 
 ## New Design with specified Length and Width
+
+## Set Zoom Valve
