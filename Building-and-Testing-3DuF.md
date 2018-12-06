@@ -6,7 +6,7 @@ Note that the gh-pages branch corresponds to the version of 3DuF on [3Duf.org](h
 
 ## Install dependencies first
 
-From the application's root folder (the one with package.json in it), run: `npm install`
+From the application's root folder (the one with package.json in it), run: `sudo npm install`. Please note that running the command without administrator privileges will not complete the dependency installations.
 
 ## Compiling
 
