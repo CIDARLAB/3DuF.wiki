@@ -1,4 +1,4 @@
-# Example Definitions
+# Component Definitions
 
 ```
         unique: {
@@ -49,4 +49,43 @@
         }
 ```
 
-# Example
+# Tool Params Example
+
+These are the params that the tool should capture via user input (current GUI based)
+
+For Components
+
+```
+toolParams: {
+            position: "position",
+
+        }
+```
+
+For Connections
+```
+        toolParams: {
+            start: "start",
+            end: "end"
+        }
+```
+
+Each tool has its own unique way of capturing the user interactions, this can be leveraged when making new interactive tools in 3DuF.
+
+# Drawing Code Parameter Maps
+
+This will be removed in the v3 of the component adding scheme, we are retaining these for now so that we can keep the code stable.
+
+```
+        featureParams: {
+            start: "start",
+            end: "end",
+            width: "channelWidth"
+        },
+        targetParams: {
+            diameter: "channelWidth",
+            channelWidth: "channelWidth"
+        },
+
+
+```
