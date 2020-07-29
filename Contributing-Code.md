@@ -1,3 +1,7 @@
+# Code Contribution Standards
+
+Please refer to [CONTRIBUTION.md](https://github.com/CIDARLAB/3DuF/blob/master/CONTRIBUTING.md) first before reading the rest of this guide.
+
 # Branch Explanations
 
 
