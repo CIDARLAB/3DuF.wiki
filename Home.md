@@ -21,7 +21,7 @@ Open `index.html` in the browser
 
 ## Compiling v2
 
-Switch to the `webpack-dev` branch
+Switch to the `webpack-build` branch
 ```
 npm install
 npm run vue-serve
