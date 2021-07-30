@@ -9,6 +9,8 @@ Here is the recommended set of tools and plugins necessary to get you started wo
 3. Chrome Plugin for v2 UI Development - https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en-US
 4. Package Manager - https://nodejs.org/en/
 
+Please install all the recommended plugs that are shown to help simplify the development process and working with teams.
+
 ## Compiling v1
 
 Switch to the `master` branch
