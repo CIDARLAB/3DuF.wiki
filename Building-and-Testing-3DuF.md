@@ -22,3 +22,5 @@ To watch the source code and re-run tests on changes, run: `npm run watch_test`
 
 To check test coverage, run: `npm run cover`, and then open coverage/lcov-report/index.html in a web browser.
 
+To start the app run: `npm run vue-serve`
+
